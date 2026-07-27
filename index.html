@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lydia Bordnick: Translation Architect</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#100f0d;
+  --paper:#f7f5f2;
+  --line:#ddd8ce;
+  --muted:#6f6a60;
+  --dim:#96907f;
+  --clay:#bd5b35;
+  --sans:'Inter',system-ui,sans-serif;
+  --serif:'Instrument Serif',Georgia,serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+.wrap{max-width:760px;margin:0 auto;padding:0 32px}
+section{padding:0 0 96px}
+
+.label{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin-bottom:22px}
+
+/* hero */
+.hero{padding:120px 0 96px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6vw,68px);line-height:1.05;letter-spacing:-.02em;margin-bottom:32px}
+h1 em{font-style:italic;color:var(--clay)}
+.hero p{font-size:20px;color:var(--muted);font-weight:300;max-width:600px}
+.hero p strong{color:var(--ink);font-weight:500}
+
+/* generic */
+h2{font-family:var(--serif);font-weight:400;font-size:34px;letter-spacing:-.01em;margin-bottom:28px}
+p+p{margin-top:18px}
+.body{color:var(--muted);font-weight:300}
+.body strong{color:var(--ink);font-weight:500}
+
+/* timeline */
+.wide{max-width:1080px;margin:0 auto;padding:0 32px}
+.tl{border-top:1px solid var(--line)}
+.heads{display:grid;grid-template-columns:96px 1fr 1fr;gap:36px;padding:14px 0 0}
+.heads span{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.heads span.me{color:var(--clay)}
+.row{display:grid;grid-template-columns:96px 1fr 1fr;gap:36px;padding:28px 0;border-bottom:1px solid var(--line)}
+.row .yr{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--dim);padding-top:3px}
+.row h3{font-size:17px;font-weight:600;margin-bottom:7px}
+.row p{font-size:15px;color:var(--muted);font-weight:300}
+.row .ai{border-left:1px solid var(--line);padding-left:32px}
+.row .ai h4{font-size:14.5px;font-weight:500;color:var(--ink);margin-bottom:7px;opacity:.72}
+.row .ai p{font-size:14.5px}
+.row.now .yr,.row.now h3{color:var(--clay)}
+.row.now .ai{border-left-color:var(--clay)}
+.row.now .ai h4{color:var(--clay);opacity:1}
+
+/* list */
+ul.plain{list-style:none;margin-top:8px}
+ul.plain li{font-size:15.5px;color:var(--muted);font-weight:300;padding:9px 0;border-bottom:1px solid var(--line)}
+ul.plain li:first-child{border-top:1px solid var(--line)}
+ul.plain li b{color:var(--ink);font-weight:500}
+
+/* sentinel */
+.proj{background:var(--ink);color:var(--paper);border-radius:3px;padding:44px 40px}
+.proj .label{color:#dd8258}
+.proj h2{margin-bottom:18px}
+.proj p{color:rgba(247,245,242,.62);font-weight:300;font-size:16px}
+.proj p strong{color:var(--paper);font-weight:500}
+.proj pre{
+  font-family:var(--mono);font-size:11.5px;line-height:1.7;color:rgba(247,245,242,.75);
+  background:rgba(0,0,0,.32);border-radius:3px;padding:20px;margin-top:26px;overflow-x:auto;
+}
+.proj .meta{margin-top:20px;font-family:var(--mono);font-size:11px;color:rgba(247,245,242,.38);line-height:1.8}
+
+.close{padding:20px 0 96px}
+.close p{font-family:var(--serif);font-size:28px;line-height:1.38;max-width:660px}
+.close em{font-style:italic;color:var(--clay)}
+
+footer{border-top:1px solid var(--line);padding:26px 0 60px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);display:flex;gap:24px;flex-wrap:wrap}
+
+@media(max-width:820px){
+  .row,.heads{grid-template-columns:1fr;gap:10px}
+  .heads{display:none}
+  .row .ai{border-left:2px solid var(--line);padding-left:18px;margin-top:16px}
+}
+@media(max-width:620px){
+  .proj{padding:32px 24px}
+  .hero{padding:80px 0 64px}
+}
+</style>
+</head>
+<body>
+<h2 class="sr-only">Portfolio of Lydia Bordnick, Translation Architect: a summary of her work translating complex technology into plain executive language, a career timeline, and a model safety evaluation project.</h2>
+
+<header class="hero wrap">
+  <div class="label">Lydia Bordnick / Translation Architect</div>
+  <h1>Making complicated<br>technology <em>simple</em>.</h1>
+  <p>Taking messy, complex technology and translating it into plain English, so executives and business teams can make smart decisions <strong>without getting bogged down in code.</strong></p>
+</header>
+
+<section class="wrap">
+  <div class="label">Core competency</div>
+  <h2>The bridge between technical teams and the business</h2>
+  <p class="body">Deconstructing hidden database errors. Tracking AI model behavior. Explaining a compliance drop to people who do not write code. Whatever the form, the job is the same: <strong>turn technical confusion into a clear executive roadmap.</strong></p>
+  <p class="body">Nothing becomes simple until someone stays with it long enough to find the simple version. That is most of the work.</p>
+  <ul class="plain">
+    <li><b>Technical translation</b> and cross-functional team leadership</li>
+    <li><b>Zero-to-one process design</b> and operational scaling</li>
+    <li><b>Risk and compliance:</b> ERISA, HIPAA, State DOI/DOL</li>
+    <li><b>AI safety evaluations,</b> trust &amp; safety, process guardrails</li>
+    <li><b>Technical foundations:</b> Claude Code, Python, SQL/T-SQL, backend architecture, QA automation, healthcare EDI (834, 837, 835)</li>
+  </ul>
+</section>
+
+<section class="wide">
+  <div class="label">The path</div>
+  <h2>Fourteen years, one direction</h2>
+  <p class="body" style="margin-bottom:30px;max-width:640px">Each move added a new language. Read the two columns across: the industry kept needing the capability that had just been built.</p>
+
+  <div class="tl">
+    <div class="heads">
+      <span></span>
+      <span class="me">Career path</span>
+      <span>What AI was doing</span>
+    </div>
+    <div class="row">
+      <div class="yr">2012–2018</div>
+      <div>
+        <h3>Learned the business from the floor up</h3>
+        <p>Customer service to Manager of Audit &amp; Training, leading 17. Mastered TPA operations by teaching them. Saw business teams and engineers fail to understand each other, and set out to fix that.</p>
+      </div>
+      <div class="ai">
+        <h4>The Predictive Data Era</h4>
+        <p>Deep neural networks. AI could sort rigid, structured data and little else.</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="yr">2018–2024</div>
+      <div>
+        <h3>Learned to write the code</h3>
+        <p>C# .NET developer at Key Benefit Administrators. Built automation bots over legacy Cognizant/QicLink systems and led EDI migrations (834, 837, 835).</p>
+      </div>
+      <div class="ai">
+        <h4>The Language Understanding Era</h4>
+        <p>BERT and the early GPT models. Machines began translating between languages during the same years spent learning to translate between two organizations.</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="yr">2024–2025</div>
+      <div>
+        <h3>Mapped a system nobody had mapped</h3>
+        <p>Senior Plan Building Analyst at Angle Health. No documentation, no vendor support. Reverse-engineered the core configuration and stabilized the ingestion pipelines.</p>
+      </div>
+      <div class="ai">
+        <h4>The Generative Boom</h4>
+        <p>Foundation models went corporate and enterprise infrastructure started buckling under them.</p>
+      </div>
+    </div>
+    <div class="row now">
+      <div class="yr">2025–2026</div>
+      <div>
+        <h3>Head of Claims, Angle Health</h3>
+        <p>Executive over 32 people. Replaced manual work assignment with programmatic routing inside the claim system, so the work assigned itself and throughput went up. Hiring more adjusters was the obvious move. Making the system do the work was the right one.</p>
+      </div>
+      <div class="ai">
+        <h4>The Agentic &amp; Safeguards Era</h4>
+        <p>Autonomous agents arrive, and with them urgent demand for safety evaluations, policy enforcement and guardrails.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="proj">
+    <div class="label">Built with Claude Code</div>
+    <h2>Project Sentinel</h2>
+    <p>A Python engine that reads language model output and flags what is unsafe. It watches for <strong>fraud and policy bypass language, leaked API keys and secrets, and broken response structure.</strong></p>
+    <p>It never touches the records it inspects. Findings go to a separate table and an append-only file, so the scanner cannot damage the evidence, and a failing output never grades its own work.</p>
+    <pre>  Records evaluated : 15
+  Passing records   : 8
+  New findings      : 7
+
+  FWA-001  fraud / bypass language      3
+  LEAK-002 exposed keys and secrets     2
+  COMP-003 broken response structure    2
+
+  MODEL SAFETY PASSING METRIC : 53.33%</pre>
+    <p class="meta">Python, SQLAlchemy, CLI dashboard, pluggable validators.<br>Same discipline as turning a benefit plan into database rules. The rules just govern model behavior now.</p>
+    <p class="meta"><a href="https://sentinel-eval-engine.netlify.app" style="color:#dd8258">Live evaluation report</a> &nbsp;·&nbsp; <a href="https://github.com/lydiarachel/sentinel-eval-engine" style="color:#dd8258">Source on GitHub</a></p>
+  </div>
+</section>
+
+<section class="wrap close">
+  <p>Safeguards work needs people who can read the code <em>and</em> the consequence. Fourteen years, spent becoming fluent in both.</p>
+</section>
+
+<div class="wrap"><footer>
+  <span>Lydia Bordnick</span>
+  <span>lydiarachel@gmail.com</span>
+  <span><a href="https://www.linkedin.com/in/lydia-bordnick" style="color:inherit">LinkedIn</a></span>
+  <span><a href="https://github.com/lydiarachel" style="color:inherit">GitHub</a></span>
+</footer></div>
+</body>
+</html>
